@@ -19,5 +19,3 @@ java Main
 
 También puede abrirse en NetBeans y ejecutar `Main.java`.
 
-## Autor
-Tecnológico Universitario Rumiñahui, asignatura de Programación Orientada a Objetos.
